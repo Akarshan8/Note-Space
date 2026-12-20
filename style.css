@@ -1,0 +1,185 @@
+/* Basic page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #222222;
+}
+
+/* Main container */
+
+.container {
+display: flex;
+min-height: 100vh;
+
+}
+
+/* side bar */
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-right: 1px solid #eeeeee;
+    min-height: 100vh;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    margin-bottom: 40px;
+}
+
+
+.sidebar nav{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #eeeeee;
+    color: #222222;
+}
+
+.categories {
+    margin-top: 40px;
+}
+
+.categories h3 {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.categories a {
+    display: block;
+}
+
+/* MAin content */
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+}   
+
+/*Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1{
+    font-size: 32px;
+}
+
+header p {
+    color: #777777;
+    margin-top: 8px;
+}
+
+/* New note button */
+
+header button {
+    background-color: #222222;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* sEARCH bar */
+
+.search-box {
+    margin-top: 35px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* Notes section */
+
+.notes-section {
+    margin-top: 35px;
+}
+
+.notes-section h2 {
+    margin-bottom: 20px;
+}
+
+/* Sidebar links */
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #666666;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.sidebar a:hover,
+.sidebar a:active {
+    background-color: #eeeeee;
+    color: #222222;
+}
+
+/* Notes container */
+
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* nOtes cards */
+
+.note card {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    min-height: 150px;
+    cursor: pointer;
+}
+
+.note-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.note-card p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.note-card:hover {
+    border-color: #cccccc;
+}
+
+/* note category */
+
+.note-category {
+    display: inline-block;
+    font-size: 12px;
+    font-size: bold;
+    text-transform: uppercase;
+    background-color: #e8eee4;
+    color: #536b48;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}

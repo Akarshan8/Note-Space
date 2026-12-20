@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NoteSpace - Your Personal Notes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- Main container-->
+    <div class="container">
+
+        <!-- Sidebar-->
+         <aside class="sidebar">
+
+         <h2> Note Space</h2>
+
+         <nav>
+            <a href="#" class="active" id="all-notes-btn"> All Notes</a>
+            <a href="#" id="pinned-notes-btn"> Pinned Notes</a>
+            <a href="#" id="deleted-notes-btn"> Recently Deleted</a>
+         </nav>
+
+         <div class="categories">
+            <h3> Categories</h3>
+
+            <a href="#" id="personal-category-btn"> Personal</a>
+            <a href="#" id="study-category-btn"> Study</a>
+            <a href="#" id="ideas-category-btn"> Ideas</a>
+         </div>
+
+         </aside>
+
+         <!-- Main content-->
+
+         <main class="main-content">
+
+            <!-- Top section-->
+
+            <header>
+
+                <div>
+                    <h1> My notes</h1>
+                    <p> Keep your thought organized.</p>
+                </div>
+
+               <button id="new-note-btn"> + New Note</button>
+
+            </header>
+
+            <!-- Search bar-->
+             <div class="search-box">
+                <input type="text" placeholder="Search your notes..." id="search-input">
+             </div>
+
+             <!--Notes section-->
+             <section class="notes-section">
+                <h2> All Notes</h2>
+
+                <div class="notes-container">
+
+                    <div class="note-card"> 
+                        <h3> Science notes</h3>
+                        <p> notes about electricty and energy</p>
+                    </div>
+
+                    <div class="note-card">
+                        <h3> Project Ideas</h3>
+                        <p> Some ideas for my next coding projects.</p>
+                    </div>
+
+                    <div class="note-card">
+                        <h3> My Learning Goals</h3>
+                        <p> Learn JavaScript and build more projects.</p>
+                    </div>
+                </div>
+                   
+                    
+                
+            </section>
+        </main>
+
+    </div>        
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
